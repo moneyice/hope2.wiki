@@ -15,11 +15,11 @@ http://hope2.qianyitian.com:8002/search?word=输入文字
 
 样例：
 
-http://hope2.qianyitian.com:8002/search?word=00
-http://hope2.qianyitian.com:8002/search?word=0003
-http://hope2.qianyitian.com:8002/search?word=000333
-http://hope2.qianyitian.com:8002/search?word=zg
-http://hope2.qianyitian.com:8002/search?word=zgpn
+> http://hope2.qianyitian.com:8002/search?word=00
+> http://hope2.qianyitian.com:8002/search?word=0003
+> http://hope2.qianyitian.com:8002/search?word=000333
+> http://hope2.qianyitian.com:8002/search?word=zg
+> http://hope2.qianyitian.com:8002/search?word=zgpn
 ***
 
 
