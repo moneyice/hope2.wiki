@@ -1,9 +1,11 @@
 # 接口说明
 
-## 关于这个功能的接口
-http://hope2.qianyitian.com:8003/backtracking.html
 
-### 收益回溯功能
+
+
+### 收益回溯功能接口
+网页版功能演示 http://hope2.qianyitian.com:8003/backtracking.html
+
 http://hope2.qianyitian.com:8003/backtracking/股票代码?startDate=日期
 
 样例：
